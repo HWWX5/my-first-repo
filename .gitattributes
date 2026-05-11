@@ -1,0 +1,10 @@
+# 所有文本文件统一使用 LF 换行符
+* text=auto eol=lf
+
+# 明确指定二进制文件（不需要转换）
+*.class binary
+*.jar binary
+*.war binary
+*.png binary
+*.jpg binary
+*.gif binary
